@@ -1,0 +1,18 @@
+body {
+    scroll-behavior: smooth;
+}
+
+.section {
+    padding: 100px 20px;
+    margin-top: 60px;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.navbar .nav-link {
+    margin-left: 15px;
+    cursor: pointer;
+}
